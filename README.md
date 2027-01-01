@@ -1,108 +1,131 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,50:6F42C1,100:00C7A5&height=180&section=header&text=KARUNAKAR%20MOHANTA&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=17" width="100%" />
+<!-- PIXEL-STYLE HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0788E8,55:1769AA,100:00C98D&height=190&section=header&text=KARUNAKAR%20MOHANTA&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=59&animation=fadeIn" alt="Karunakar Mohanta - Software Engineer and Full Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C7A5&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Java+%7C+Spring+Boot+%7C+Angular;Building+Modern+Web+Applications;Always+Learning+Something+New!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=20C997&center=true&vCenter=true&width=720&lines=Welcome+to+my+developer+profile!;Java+%7C+Spring+Boot+%7C+Angular;Building+useful+web+applications;Learning%2C+building%2C+and+growing+every+day." alt="Typing introduction" />
 
-</div>
-
-## 🎮 PLAYER 1 : KARUNAKAR
-
-👨‍💻 Software Engineer | Full Stack Developer
-
-🎓 B.Tech Computer Science & Engineering (2026)
-
-📍 Bengaluru, India
-
-🚀 Passionate about Software Development, Web Technologies and Problem Solving.
-
----
-
-## 🔗 CONNECT WITH ME
-
-<p align="center">
-<a href="https://github.com/KarunakarMohanta">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/karunakar-mohanta-b74bb2375/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<p>
+  <a href="https://www.linkedin.com/in/karunakar-mohanta-b74bb2375/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/KarunakarMohanta"><img src="https://img.shields.io/badge/GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
+</div>
+
 ---
 
-## 🏆 MAIN QUEST : MY PROJECTS
+## 🏁 PLAYER 1 — ABOUT ME
 
-### 💻 Employee Management System
-- Angular, TypeScript, Bootstrap
-- Java, Spring Boot, PostgreSQL
-- Employee CRUD, Authentication and Dashboard
+```text
+NAME       Karunakar Mohanta
+ROLE       Software Engineer | Full Stack Developer
+EDUCATION  B.Tech in Computer Science & Engineering (2026)
+LOCATION   Bengaluru, India
+FOCUS      Full-stack development, REST APIs and software testing
+```
 
-🔗 [View Project](https://github.com/KarunakarMohanta/karunakar-employee-management-system)
+I enjoy building practical web applications and learning technologies by working on real projects. My core development stack includes Java, Spring Boot, Angular and databases.
+
+---
+
+## 🏆 MAIN QUEST — FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💼 Employee Management System
+
+A full-stack employee management application.
+
+- Angular, TypeScript and Bootstrap
+- Java and Spring Boot REST APIs
+- PostgreSQL and Spring Data JPA
+- Employee CRUD, authentication and dashboard
+
+<a href="https://github.com/KarunakarMohanta/karunakar-employee-management-system"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View Employee Management System"/></a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🤖 AI-TaskFlow
-- Angular, Node.js, Express.js
-- MongoDB, JWT Authentication
-- Task Management, Search, Filter and Analytics
 
-🔗 [View Project](https://github.com/KarunakarMohanta/AI-TaskFlow)
+A task management application with a modern full-stack architecture.
 
----
+- Angular frontend
+- Node.js and Express.js backend
+- MongoDB database
+- JWT authentication
+- Task CRUD, search, filters and analytics
 
-## 🌳 SKILL TREE
+<a href="https://github.com/KarunakarMohanta/AI-TaskFlow"><img src="https://img.shields.io/badge/VIEW_PROJECT-238636?style=for-the-badge&logo=github&logoColor=white" alt="View AI-TaskFlow"/></a>
 
-| Category | Technologies |
-|---|---|
-| Languages | Java, JavaScript, TypeScript |
-| Frontend | Angular, HTML5, CSS3, Bootstrap |
-| Backend | Spring Boot, Node.js, Express.js |
-| Database | MySQL, PostgreSQL, MongoDB |
-| Tools | Git, GitHub, Postman, VS Code |
-| Testing | Manual Testing, API Testing |
+</td>
+</tr>
+</table>
 
 ---
 
-## 💼 EXPERIENCE
-
-**CSIR – National Aerospace Laboratories (NAL)**
-
-Full Stack Developer Intern
-
-📍 Bengaluru | April 2026 – June 2026
-
-- Developed a diabetic health analysis and data visualization module.
-- Worked with Angular and Chart.js.
-- Used Spring Boot and MySQL.
-
----
-
-## 📊 GITHUB QUEST LOG
+## 🌳 SKILL TREE — TECHNOLOGIES I USE
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KarunakarMohanta&show_icons=true&theme=tokyonight&hide_border=true" />
+**LANGUAGES**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarunakarMohanta&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css" alt="Java, JavaScript, TypeScript, HTML and CSS"/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=KarunakarMohanta&theme=tokyonight&hide_border=true" />
+**FRONTEND & BACKEND**
+
+<img src="https://skillicons.dev/icons?i=angular,spring,nodejs,express,bootstrap" alt="Angular, Spring, Node.js, Express and Bootstrap"/>
+
+**DATABASES & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,postman,vscode" alt="MySQL, PostgreSQL, MongoDB, Git, GitHub, Postman and VS Code"/>
 
 </div>
 
 ---
 
-## 🎯 MY OBJECTIVES
+## 💼 EXPERIENCE — CSIR-NAL
 
-- ✅ Build real-world applications
-- ✅ Improve Java and Angular skills
-- ✅ Learn new technologies
-- ✅ Contribute to development projects
-- 🎯 Become a successful Software Engineer
+**Full Stack Developer Intern**  
+CSIR–National Aerospace Laboratories (CSIR-NAL), Bengaluru  
+**April 2026 – June 2026**
+
+- Worked on a diabetic health analysis and data visualization module.
+- Used Angular and Chart.js for frontend data visualization.
+- Worked with Spring Boot and MySQL.
+
+---
+
+## 📊 QUEST LOG — GITHUB ACTIVITY
 
 <div align="center">
 
-### 🚀 THANKS FOR VISITING MY PROFILE!
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KarunakarMohanta&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:00C7A5&height=100&section=footer" width="100%"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarunakarMohanta&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=KarunakarMohanta&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## 🎯 OBJECTIVES
+
+- [x] Build full-stack applications
+- [x] Work with frontend and backend technologies
+- [ ] Contribute to open-source projects
+- [ ] Strengthen data structures and problem-solving
+- [ ] Keep learning and grow as a software engineer
+
+---
+
+<div align="center">
+
+### ⭐ THANKS FOR VISITING MY PROFILE!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0788E8,100:00C98D&height=105&section=footer" width="100%" alt="Footer"/>
 
 </div>
