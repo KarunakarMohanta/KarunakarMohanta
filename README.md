@@ -1,107 +1,108 @@
-::: {align="center"}
-# 👾 KARUNAKAR MOHANTA
 
-### PLAYER 01 · FULL STACK DEVELOPER
+<div align="center">
 
-**Java • Spring Boot • Angular • TypeScript • Node.js**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,50:6F42C1,100:00C7A5&height=180&section=header&text=KARUNAKAR%20MOHANTA&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=17" width="100%" />
 
-[LinkedIn](https://www.linkedin.com/in/karunakar-mohanta-b74bb2375/) ·
-[GitHub
-Repositories](https://github.com/KarunakarMohanta?tab=repositories) ·
-[Email](mailto:YOUR_EMAIL@example.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C7A5&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Java+%7C+Spring+Boot+%7C+Angular;Building+Modern+Web+Applications;Always+Learning+Something+New!" />
 
-`<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,50:173b52,100:1b6b58&height=120&section=header&text=BUILD.%20LEARN.%20LEVEL%20UP.&fontSize=27&fontColor=ffffff&animation=fadeIn" width="100%" alt="Build Learn Level Up banner" />`{=html}
-:::
+</div>
 
-------------------------------------------------------------------------
+## 🎮 PLAYER 1 : KARUNAKAR
 
-## 🕹️ LEVEL 1 --- PLAYER PROFILE
+👨‍💻 Software Engineer | Full Stack Developer
 
--   🎓 B.Tech in Computer Science & Engineering, 2026
--   💻 Full Stack Developer focused on building practical web
-    applications
--   🧪 Internship experience at CSIR-NAL, Bengaluru
--   🌱 Currently improving my skills in backend development, API design
-    and testing
--   🎯 Interested in Software Engineer, Full Stack Developer and QA
-    opportunities
+🎓 B.Tech Computer Science & Engineering (2026)
 
-## 🗺️ LEVEL 2 --- MAIN QUESTS
+📍 Bengaluru, India
 
-### 🧑‍💼 Employee Management System
+🚀 Passionate about Software Development, Web Technologies and Problem Solving.
 
-**Angular · TypeScript · Java · Spring Boot · PostgreSQL**
+---
 
-A full-stack employee management application with employee CRUD
-operations, authentication, profiles, dashboard and REST APIs.
+## 🔗 CONNECT WITH ME
 
-[View project
-repository](https://github.com/KarunakarMohanta/karunakar-employee-management-system)
+<p align="center">
+<a href="https://github.com/KarunakarMohanta">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/karunakar-mohanta-b74bb2375/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+</p>
+
+---
+
+## 🏆 MAIN QUEST : MY PROJECTS
+
+### 💻 Employee Management System
+- Angular, TypeScript, Bootstrap
+- Java, Spring Boot, PostgreSQL
+- Employee CRUD, Authentication and Dashboard
+
+🔗 [View Project](https://github.com/KarunakarMohanta/karunakar-employee-management-system)
 
 ### 🤖 AI-TaskFlow
+- Angular, Node.js, Express.js
+- MongoDB, JWT Authentication
+- Task Management, Search, Filter and Analytics
 
-**Angular · Node.js · Express.js · MongoDB**
+🔗 [View Project](https://github.com/KarunakarMohanta/AI-TaskFlow)
 
-A task-management application with JWT authentication, task CRUD,
-search, filtering, sorting, pagination and charts.
+---
 
-[View project
-repository](https://github.com/KarunakarMohanta/AI-TaskFlow)
+## 🌳 SKILL TREE
 
-## 🌳 LEVEL 3 --- SKILL TREE
+| Category | Technologies |
+|---|---|
+| Languages | Java, JavaScript, TypeScript |
+| Frontend | Angular, HTML5, CSS3, Bootstrap |
+| Backend | Spring Boot, Node.js, Express.js |
+| Database | MySQL, PostgreSQL, MongoDB |
+| Tools | Git, GitHub, Postman, VS Code |
+| Testing | Manual Testing, API Testing |
 
-  -----------------------------------------------------------------------
-  Category                            Skills
-  ----------------------------------- -----------------------------------
-  Languages                           Java, JavaScript, TypeScript, SQL
+---
 
-  Frontend                            Angular, HTML5, CSS3, Bootstrap
+## 💼 EXPERIENCE
 
-  Backend                             Spring Boot, Node.js, Express.js,
-                                      REST APIs
+**CSIR – National Aerospace Laboratories (NAL)**
 
-  Databases                           PostgreSQL, MongoDB, MySQL
+Full Stack Developer Intern
 
-  Tools                               Git, GitHub, Postman, VS Code
+📍 Bengaluru | April 2026 – June 2026
 
-  Testing                             Manual Testing, Test Case Design,
-                                      REST API Testing, Selenium Basics
+- Developed a diabetic health analysis and data visualization module.
+- Worked with Angular and Chart.js.
+- Used Spring Boot and MySQL.
 
-  Visualization                       Chart.js, ng2-charts
-  -----------------------------------------------------------------------
+---
 
-## 🧪 LEVEL 4 --- EXPERIENCE
+## 📊 GITHUB QUEST LOG
 
-**Full Stack Developer Intern --- CSIR-NAL, Bengaluru**\
-April 2026 -- June 2026
+<div align="center">
 
--   Worked on a diabetic health analysis and data visualization module.
--   Used Angular and Chart.js for frontend visualizations.
--   Worked with Spring Boot and MySQL for backend and data handling.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KarunakarMohanta&show_icons=true&theme=tokyonight&hide_border=true" />
 
-## 📊 LEVEL 5 --- GITHUB STATS
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarunakarMohanta&layout=compact&theme=tokyonight&hide_border=true" />
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=KarunakarMohanta&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarunakarMohanta&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />`{=html}
+<img width="90%" src="https://streak-stats.demolab.com?user=KarunakarMohanta&theme=tokyonight&hide_border=true" />
 
-`<img src="https://streak-stats.demolab.com?user=KarunakarMohanta&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />`{=html}
-:::
+</div>
 
-## 🏆 LEVEL 6 --- ACHIEVEMENTS
+---
 
-::: {align="center"}
-`<img src="https://github-profile-trophy.vercel.app/?username=KarunakarMohanta&theme=algolia&no-frame=true&row=1&column=6" alt="GitHub profile trophies" />`{=html}
-:::
+## 🎯 MY OBJECTIVES
 
-------------------------------------------------------------------------
+- ✅ Build real-world applications
+- ✅ Improve Java and Angular skills
+- ✅ Learn new technologies
+- ✅ Contribute to development projects
+- 🎯 Become a successful Software Engineer
 
-::: {align="center"}
-### 🚀 READY FOR THE NEXT QUEST?
+<div align="center">
 
-**Let's connect and build something useful!**
+### 🚀 THANKS FOR VISITING MY PROFILE!
 
-[LinkedIn](https://www.linkedin.com/in/karunakar-mohanta-b74bb2375/) ·
-[Explore My
-Repositories](https://github.com/KarunakarMohanta?tab=repositories)
-:::
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:00C7A5&height=100&section=footer" width="100%"/>
+
+</div>
