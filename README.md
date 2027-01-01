@@ -1,28 +1,20 @@
 <div align="center">
 
-<!-- The dashboard artwork is a visual header; the real project links below remain clickable. -->
-<img src="./profile-dashboard.svg" width="100%" alt="Karunakar Mohanta gaming-style developer portfolio dashboard"/>
+<img src="assets/banner.svg" width="100%" alt="Karunakar Mohanta - Full Stack Developer">
 
-</div>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=for-the-badge" height="40" alt="LinkedIn"></a>
+<a href="https://github.com/KarunakarMohanta"><img src="https://img.shields.io/badge/GitHub-22262e?style=for-the-badge&logo=github&logoColor=white" height="40" alt="GitHub"></a>
+<a href="mailto:karunakar.mohanta@gmail.com"><img src="https://img.shields.io/badge/Email-1a8f3c?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Email"></a>
+<a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-8a2be2?style=for-the-badge" height="40" alt="Portfolio"></a>
 
-## 🔗 OPEN MY QUESTS
+<img src="assets/quest.svg" width="100%" alt="Main quest: Build Amazing Things">
 
-| Project | Description | Link |
-|---|---|---|
-| 💼 Employee Management System | Angular · Spring Boot · PostgreSQL | [View repository](https://github.com/KarunakarMohanta/karunakar-employee-management-system) |
-| 🤖 AI-TaskFlow | Angular · Node.js · Express · MongoDB | [View repository](https://github.com/KarunakarMohanta/AI-TaskFlow) |
+<a href="https://github.com/KarunakarMohanta?tab=repositories"><img src="assets/projects.svg" width="100%" alt="My projects and objectives"></a>
 
-## 🌐 CONNECT
+<img src="assets/skills.svg" width="100%" alt="Java, Spring Boot, Angular, TypeScript, JavaScript, Node.js, Express.js, MySQL, PostgreSQL, MongoDB, Bootstrap, Git">
 
-<p align="center">
-<a href="https://www.linkedin.com/in/karunakar-mohanta-b74bb2375/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/KarunakarMohanta"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="mailto:karunakar.mohanta@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<img src="assets/experience.svg" width="100%" alt="Software Development Intern at CSIR-NAL">
 
-## 📊 GITHUB ACTIVITY
+<a href="https://YOUR-PARTY-AI-URL"><img src="assets/partyai.svg" width="100%" alt="Party AI - AI-powered party planning assistant"></a>
 
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KarunakarMohanta&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarunakarMohanta&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </div>
