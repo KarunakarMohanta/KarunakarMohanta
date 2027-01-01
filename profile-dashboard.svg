@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1040" viewBox="0 0 1100 1040">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#087ee8"/><stop offset="1" stop-color="#16c784"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#252d3a"/><stop offset="1" stop-color="#151b25"/></linearGradient>
+  <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#45c94b"/><stop offset="1" stop-color="#287a35"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1100" height="1040" fill="#fff"/>
+<!-- hero -->
+<rect x="12" y="12" width="1076" height="235" rx="12" fill="url(#sky)"/>
+<g fill="#d8f1ff" opacity=".9"><path d="M580 48h25v-12h38v12h18v13h-81z"/><path d="M825 72h28V58h43v14h20v13h-91z"/></g>
+<text x="48" y="75" font-family="monospace" font-size="25" font-weight="bold" fill="#fff">PLAYER 1</text>
+<text x="48" y="125" font-family="monospace" font-size="48" font-weight="900" fill="#fff">KARUNAKAR</text>
+<text x="48" y="174" font-family="monospace" font-size="48" font-weight="900" fill="#fff">MOHANTA</text>
+<text x="50" y="210" font-family="Arial" font-size="22" font-weight="bold" fill="#102235">Software Engineer | Full Stack Developer</text>
+<text x="850" y="52" font-family="monospace" font-size="20" font-weight="bold" fill="#fff">QUESTS</text>
+<text x="850" y="82" font-family="monospace" font-size="25" font-weight="bold" fill="#fff">BUILDING</text>
+<text x="982" y="52" font-family="monospace" font-size="20" font-weight="bold" fill="#fff">LEVEL</text>
+<text x="982" y="82" font-family="monospace" font-size="25" font-weight="bold" fill="#fff">2026</text>
+<!-- pixel landscape -->
+<path d="M12 202h70v-20h48v20h52v-32h55v32h60v-25h70v25h65v-42h55v42h75v-25h55v25h60v-32h60v32h80v-24h55v24h80v45H12z" fill="#57d64c"/>
+<rect x="12" y="225" width="1076" height="22" fill="url(#ground)"/>
+<path d="M12 238h1076v9H12z" fill="#75472b"/>
+<g fill="#9a642f"><rect x="720" y="104" width="44" height="34"/><rect x="766" y="104" width="44" height="34"/><rect x="812" y="104" width="44" height="34"/></g>
+<g fill="#ffcf42" stroke="#8c531c" stroke-width="3"><rect x="766" y="104" width="44" height="34"/><rect x="812" y="104" width="44" height="34"/></g>
+<g fill="#fff" font-family="Arial" font-size="26" font-weight="bold"><text x="780" y="132">?</text><text x="826" y="132">?</text></g>
+<rect x="1000" y="144" width="54" height="80" rx="5" fill="#168c39" stroke="#075b28" stroke-width="5"/><rect x="990" y="136" width="74" height="17" rx="4" fill="#39d45a" stroke="#075b28" stroke-width="5"/>
+<!-- pixel player -->
+<g transform="translate(590 135)">
+ <rect x="15" y="0" width="36" height="12" fill="#1b1b25"/><rect x="8" y="10" width="50" height="34" fill="#f0b27d"/>
+ <rect x="8" y="10" width="9" height="12" fill="#1b1b25"/><rect x="49" y="10" width="9" height="12" fill="#1b1b25"/>
+ <rect x="20" y="25" width="6" height="6" fill="#18202a"/><rect x="42" y="25" width="6" height="6" fill="#18202a"/>
+ <rect x="17" y="44" width="34" height="45" fill="#1769aa"/><rect x="2" y="48" width="15" height="34" fill="#f0b27d"/><rect x="51" y="48" width="15" height="34" fill="#f0b27d"/>
+ <rect x="17" y="89" width="14" height="28" fill="#26364c"/><rect x="38" y="89" width="14" height="28" fill="#26364c"/>
+ <rect x="10" y="114" width="23" height="10" fill="#171923"/><rect x="37" y="114" width="23" height="10" fill="#171923"/>
+</g>
+<!-- social bar -->
+<g font-family="Arial" font-size="20" font-weight="bold" text-anchor="middle">
+ <rect x="12" y="264" width="255" height="54" rx="10" fill="#0969da"/><text x="139" y="298" fill="#fff">in  LINKEDIN ↗</text>
+ <rect x="282" y="264" width="255" height="54" rx="10" fill="#24292f"/><text x="409" y="298" fill="#fff">◉  GITHUB ↗</text>
+ <rect x="552" y="264" width="255" height="54" rx="10" fill="#12845b"/><text x="679" y="298" fill="#fff">✉  EMAIL ↗</text>
+ <rect x="822" y="264" width="266" height="54" rx="10" fill="#7136c8"/><text x="955" y="298" fill="#fff">◎  PORTFOLIO</text>
+</g>
+<!-- quest strip -->
+<rect x="12" y="336" width="1076" height="86" rx="12" fill="#f7f9fc" stroke="#d8dee8" stroke-width="2"/>
+<text x="38" y="367" font-family="Arial" font-size="18" font-weight="bold" fill="#0969da">🏆 MAIN QUEST</text>
+<text x="38" y="398" font-family="Arial" font-size="29" font-weight="bold" fill="#17202d">Build Amazing Things 🚀</text>
+<text x="770" y="388" font-family="Arial" font-size="27" fill="#f5b900">★ ★ ★ ★ ★ ★ ★ ★</text>
+<!-- projects card -->
+<rect x="12" y="440" width="1076" height="220" rx="13" fill="url(#panel)" stroke="#10151d" stroke-width="2"/>
+<rect x="30" y="454" width="190" height="36" rx="8" fill="#f5c52d"/>
+<text x="45" y="480" font-family="Arial" font-size="21" font-weight="bold" fill="#141a22">★ MAIN QUEST</text>
+<text x="42" y="540" font-family="Arial" font-size="34" font-weight="bold" fill="#fff">Projects</text>
+<text x="42" y="570" font-family="Arial" font-size="18" fill="#d7e0ed">Some of my notable projects:</text>
+<g font-family="Arial" font-size="17" font-weight="bold" fill="#f4f7fb">
+ <rect x="34" y="590" width="280" height="48" rx="9" fill="#303a49"/><text x="50" y="620">💼 Employee Management System</text>
+ <rect x="330" y="590" width="215" height="48" rx="9" fill="#303a49"/><text x="348" y="620">🤖 AI-TaskFlow</text>
+</g>
+<line x1="700" y1="470" x2="700" y2="638" stroke="#596273" stroke-width="2"/>
+<text x="735" y="492" font-family="Arial" font-size="24" font-weight="bold" fill="#ffcf33">OBJECTIVES</text>
+<g font-family="Arial" font-size="19" fill="#fff">
+ <text x="738" y="535">🟩 Learn new technologies</text><text x="738" y="570">🟩 Build useful applications</text><text x="738" y="605">🟩 Contribute to projects</text><text x="738" y="640">🟩 Grow as an engineer</text>
+</g>
+<!-- skills card -->
+<rect x="12" y="678" width="1076" height="130" rx="13" fill="url(#panel)" stroke="#10151d" stroke-width="2"/>
+<rect x="30" y="692" width="112" height="34" rx="8" fill="#159eea"/><text x="48" y="716" font-family="Arial" font-size="20" font-weight="bold" fill="#fff">SKILL</text>
+<text x="42" y="770" font-family="Arial" font-size="32" font-weight="bold" fill="#fff">Skills</text>
+<text x="42" y="794" font-family="Arial" font-size="17" fill="#d7e0ed">Technologies I work with:</text>
+<g font-family="Arial" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">
+ <rect x="350" y="710" width="120" height="34" rx="17" fill="#303a49"/><text x="410" y="733">Java</text>
+ <rect x="480" y="710" width="155" height="34" rx="17" fill="#303a49"/><text x="557" y="733">Spring Boot</text>
+ <rect x="645" y="710" width="125" height="34" rx="17" fill="#303a49"/><text x="707" y="733">Angular</text>
+ <rect x="780" y="710" width="135" height="34" rx="17" fill="#303a49"/><text x="847" y="733">TypeScript</text>
+ <rect x="350" y="754" width="145" height="34" rx="17" fill="#303a49"/><text x="422" y="777">JavaScript</text>
+ <rect x="505" y="754" width="135" height="34" rx="17" fill="#303a49"/><text x="572" y="777">Node.js</text>
+ <rect x="650" y="754" width="145" height="34" rx="17" fill="#303a49"/><text x="722" y="777">PostgreSQL</text>
+ <rect x="805" y="754" width="155" height="34" rx="17" fill="#303a49"/><text x="882" y="777">MongoDB</text>
+</g>
+<!-- experience -->
+<rect x="12" y="826" width="1076" height="92" rx="13" fill="url(#panel)" stroke="#10151d" stroke-width="2"/>
+<rect x="30" y="840" width="170" height="34" rx="8" fill="#16c9b0"/><text x="45" y="864" font-family="Arial" font-size="19" font-weight="bold" fill="#10222a">INTERNSHIP</text>
+<text x="42" y="895" font-family="Arial" font-size="25" font-weight="bold" fill="#fff">CSIR-NAL · Bengaluru</text>
+<text x="720" y="882" font-family="Arial" font-size="18" font-weight="bold" fill="#b7f7d2">Full Stack Developer Intern</text>
+<text x="720" y="906" font-family="Arial" font-size="15" fill="#d7e0ed">Angular · Chart.js · Spring Boot · MySQL</text>
+<!-- latest quest -->
+<rect x="12" y="936" width="1076" height="92" rx="13" fill="url(#panel)" stroke="#10151d" stroke-width="2"/>
+<rect x="30" y="950" width="170" height="34" rx="8" fill="#d65acb"/><text x="45" y="974" font-family="Arial" font-size="19" font-weight="bold" fill="#171322">LATEST QUEST</text>
+<text x="42" y="1010" font-family="Arial" font-size="27" font-weight="bold" fill="#fff">Keep learning. Keep building. Level up!</text>
+<text x="800" y="1008" font-family="Arial" font-size="18" fill="#ffcf33">★  ★  ★  ★  ★</text>
+</svg>
